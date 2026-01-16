@@ -1,0 +1,70 @@
+@font-face {
+    font-family: "Avara-Bold";
+    src: url("fonts/Avara-Bold.woff2") format("woff2");
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: "Avara-Bold", serif;
+    font-size: 15px;
+}
+img{
+    max-width: 100%;
+    height: auto;
+
+}
+.grid-container{
+    display: grid;
+    padding: 15px 15px 15px 15px;
+    gap: 15px;
+    grid-template-columns: 5fr 1fr 2fr 1fr;
+    grid-template-areas:
+    "name name name bio"
+    "text-1 image-1 image-1 image-1"
+    "image-2 image-2 image-2 text-2"
+    "text-3 image-3 image-3 image-3";
+}
+
+.name {
+    grid-area: name;
+}
+.name h1 {
+    font-family: "Avara-Bold", serif;
+    color: red;
+    font-size: 20rem;
+    margin: 0px;
+}
+.name h1:hover {
+    color: blue;
+    font-style: italic; 
+    font-weight: bold;
+}
+
+.bio {
+    grid-area: bio;
+}
+.bio p {
+    color: violet;
+    font-size: 30px;
+    margin: 0;
+    line-height: 1.2;
+    text-align: center;
+}
+.image-1 {
+    grid-area: image-1;
+}
+.image-2 {
+    grid-area: image-2;
+}
+.image-3 {
+    grid-area: image-3;
+}
+.text-1 {
+    grid-area: text-1;
+}
+.text-2 {
+    grid-area: text-2;
+}
+.text-3 {
+    grid-area: text-3;
+}
