@@ -1,0 +1,117 @@
+@font-face {
+  font-family: "Avara-Bold";
+  src: url("DejaVuSansCondensed-Bold.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  background-color: rgb(0, 0, 0);
+  font-family: "Avara-Bold", serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-slideshow {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(14px);
+  transform: scale(1.1);
+  opacity: 0;
+  animation: slideshow 18s infinite;
+}
+
+.slide1 {
+  animation-delay: 0s;
+}
+
+.slide2 {
+  animation-delay: 6s;
+}
+
+.slide3 {
+  animation-delay: 12s;
+}
+
+@keyframes slideshow {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.hero-title {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-title h1 {
+  font-size: 8rem;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.hero-title p {
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.grid-container{
+    display: grid;
+    padding: 15px 15px 15px 15px;
+    gap: 15px;
+    grid-template-columns: 5fr 1fr 2fr 1fr;
+    grid-template-areas:
+    "name name name bio"
+    "image-1 image-1 image-1 text-1"
+    "text-2 text-2 image-2 image-2"
+    "image-3 image-3 text-3 . "
+    "image-4 imge-4 image-4 text-4"
+    "text-5 text-5 image-5 iamge-5"
+    " . image-6 image-6 text-6";
+}
+
+.image img {
+  width: 100%;
+}
+
+.text {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 80px;
+}
