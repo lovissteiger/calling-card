@@ -25,6 +25,11 @@ img {
   inset: 0;
 }
 
+p {
+    color: white;
+}
+
+
 .slide {
   position: absolute;
   inset: 0;
@@ -97,12 +102,20 @@ img {
     grid-template-columns: 5fr 1fr 2fr 1fr;
     grid-template-areas:
     "name name name bio"
-    "image-1 image-1 image-1 text-1"
-    "text-2 text-2 image-2 image-2"
-    "image-3 image-3 text-3 . "
-    "image-4 imge-4 image-4 text-4"
-    "text-5 text-5 image-5 iamge-5"
-    " . image-6 image-6 text-6";
+    "image-1 image-1 text-1 text-1"
+    " . text-2 image-2 image-2"
+    "text-3 image-3 image-3 . "
+    "image-4 .  text-4 . "
+    " . text-5 image-5 image-5"
+    "text-6 image-6 image-6 . "
+    "image-7 . text-7 . "
+    "text-8 . image-8 image-8"
+    "image-9 image-9 text-9 text-9"
+    " . text-10 image-10 image-10"
+    "text-11 image-11 image-11 . "
+    "image-12 .  text-12 . "
+    " . text-13 image-13 image-13"
+    "text-14 image-14 image-14 . ";
 }
 
 .image img {
@@ -114,4 +127,97 @@ img {
   font-size: 20px;
   text-align: center;
   margin-bottom: 80px;
+}
+
+.name {
+    grid-area: name;
+}
+
+.bio {
+    grid-area: bio; 
+
+}
+.text-1 {
+    grid-area: text-1;
+}
+.image-1 {
+    grid-area: image-1;
+}
+.text-2 {
+    grid-area: text-2;
+}
+.image-2 {
+    grid-area: image-2;
+}
+.text-3 {
+    grid-area: text-3;
+}
+.image-3 {
+    grid-area: image-3;
+}
+.text-4 {
+    grid-area: text-4;
+}
+.image-4 {
+    grid-area: image-4;
+}
+.text-5 {
+    grid-area: text-5;
+}
+.image-5 {
+    grid-area: image-5;
+}
+.text-6 {
+    grid-area: text-6;
+}
+.image-6 {
+    grid-area: image-6;
+}
+.text-7 {
+    grid-area: text-7;
+}
+.image-7 {
+    grid-area: image-7;
+}
+.text-8 {
+    grid-area: text-8;
+}
+.image-8 {
+    grid-area: image-8;
+}
+.text-9 {
+    grid-area: text-9;
+}
+.image-9 {
+    grid-area: image-9;
+}
+.text-10 {
+    grid-area: text-10;
+}
+.image-10 {
+    grid-area: image-10;
+}
+.text-11 {
+    grid-area: text-11;
+}
+.image-11 {
+    grid-area: image-11;
+}
+.text-12 {
+    grid-area: text-12;
+}
+.image-12 {
+    grid-area: image-12;
+}
+.text-13 {
+    grid-area: text-13;
+}
+.image-13 {
+    grid-area: image-13;
+}
+.text-14 {
+    grid-area: text-14;
+}
+.image-14 {
+    grid-area: image-14;
 }

@@ -1,0 +1,303 @@
+@font-face {
+  font-family: "Avara-Bold";
+  src: url("DejaVuSansCondensed-Bold.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  background-color: rgb(0, 0, 0);
+  font-family: "Avara-Bold", serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-slideshow {
+  position: absolute;
+  inset: 0;
+}
+
+p {
+    color: white;
+}
+
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(14px);
+  transform: scale(1.1);
+  opacity: 0;
+  animation: slideshow 18s infinite;
+}
+
+.slide1 {
+  animation-delay: 0s;
+}
+
+.slide2 {
+  animation-delay: 6s;
+}
+
+.slide3 {
+  animation-delay: 12s;
+}
+
+@keyframes slideshow {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.hero-title {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-title h1 {
+  font-size: 8rem;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.hero-title p {
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.grid-container{
+    display: grid;
+    padding: 15px 15px 15px 15px;
+    gap: 15px;
+    grid-template-columns: 5fr 1fr 2fr 1fr;
+    grid-template-areas:
+    "name name name bio"
+    "image-1 image-1 text-1 text-1"
+    " . text-2 image-2 image-2"
+    "text-3 image-3 image-3 . "
+    "image-4 .  text-4 . "
+    " . text-5 image-5 image-5"
+    "text-6 image-6 image-6 . "
+    "image-7 . text-7 . "
+    "text-8 . image-8 image-8"
+    "image-9 image-9 text-9 text-9"
+    " . text-10 image-10 image-10"
+    "text-11 image-11 image-11 . "
+    "image-12 .  text-12 . "
+    " . text-13 image-13 image-13"
+    "text-14 image-14 image-14 . "
+    "image-15 image-15 text-15 text-15"
+    " . text-16 image-16 image-16"
+    "text-17 image-17 image-17 . "
+    "image-18 .  text-18 . ";
+}
+
+.image img {
+  width: 100%;
+}
+
+.text {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.name {
+    grid-area: name;
+}
+
+.bio {
+    grid-area: bio; 
+
+}
+.text-1 {
+    grid-area: text-1;
+}
+.image-1 {
+    grid-area: image-1;
+}
+.text-2 {
+    grid-area: text-2;
+}
+.image-2 {
+    grid-area: image-2;
+}
+.text-3 {
+    grid-area: text-3;
+}
+.image-3 {
+    grid-area: image-3;
+}
+.text-4 {
+    grid-area: text-4;
+}
+.image-4 {
+    grid-area: image-4;
+}
+.text-5 {
+    grid-area: text-5;
+}
+.image-5 {
+    grid-area: image-5;
+}
+.text-6 {
+    grid-area: text-6;
+}
+.image-6 {
+    grid-area: image-6;
+}
+.text-7 {
+    grid-area: text-7;
+}
+.image-7 {
+    grid-area: image-7;
+}
+.text-8 {
+    grid-area: text-8;
+}
+.image-8 {
+    grid-area: image-8;
+}
+.text-9 {
+    grid-area: text-9;
+}
+.image-9 {
+    grid-area: image-9;
+}
+.text-10 {
+    grid-area: text-10;
+}
+.image-10 {
+    grid-area: image-10;
+}
+.text-11 {
+    grid-area: text-11;
+}
+.image-11 {
+    grid-area: image-11;
+}
+.text-12 {
+    grid-area: text-12;
+}
+.image-12 {
+    grid-area: image-12;
+}
+.text-13 {
+    grid-area: text-13;
+}
+.image-13 {
+    grid-area: image-13;
+}
+.text-14 {
+    grid-area: text-14;
+}
+.image-14 {
+    grid-area: image-14;
+}
+.text-15 {
+    grid-area: text-15;
+}
+.image-15 {
+    grid-area: image-15;
+}
+.text-16 {
+    grid-area: text-16;
+}
+.image-16 {
+    grid-area: image-16;
+}
+.text-17 {
+    grid-area: text-17;
+}
+.image-17 {
+    grid-area: image-17;
+}
+.text-18 {
+    grid-area: text-18;
+}
+.image-18 {
+  grid-area: image-18;
+}
+/* ===== FULLWIDTH SECTION SLIDESHOWS ===== */
+.section-slideshow {
+  position: relative;
+  width: 100vw;        /* volle Breite */
+  height: 40vh;        /* schlank, nicht fullscreen */
+  overflow: hidden;
+  margin-bottom: 50px; /* Abstand zu Grid */
+}
+
+.section-slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: sectionSlideshow 12s infinite;
+}
+
+.section-slideshow img:nth-child(1) { animation-delay: 0s; }
+.section-slideshow img:nth-child(2) { animation-delay: 4s; }
+.section-slideshow img:nth-child(3) { animation-delay: 8s; }
+
+.section-slideshow h2 {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+  color: white;
+  z-index: 2;
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  text-transform: uppercase;
+}
+
+.section-slideshow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  z-index: 1;
+}
+
+@keyframes sectionSlideshow {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }
+  30%  { opacity: 1; }
+  40%  { opacity: 0; }
+  100% { opacity: 0; }
+}
