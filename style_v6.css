@@ -104,7 +104,8 @@ p {
 }
 
 
-.bio { grid-area: bio; }
+.bio { grid-area: bio; 
+color: white;}
 
 .image-1 { grid-area: image-1;}
 .text-1 { grid-area: text-1; }
@@ -178,12 +179,12 @@ p {
 }
 
 .trigger:hover {
-  cursor: url("data/cursor.png"), pointer;
+  cursor: url("data/cursor.svg"), pointer;
 }
 
 .image-1 img,
 .image-8 img,
 .image-15 img {
-  cursor: url("data/cursor.png"), 15 15, 
+  cursor: url("data/cursor.svg"), 15 15, 
   pointer;
 }
