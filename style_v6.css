@@ -179,12 +179,12 @@ color: white;}
 }
 
 .trigger:hover {
-  cursor: url("data/cursor.svg"), pointer;
+  cursor: url("data/cursor.png"), pointer;
 }
 
 .image-1 img,
 .image-8 img,
 .image-15 img {
-  cursor: url("data/cursor.svg"), 15 15, 
+  cursor: url("data/cursor.png"), 15 15, 
   pointer;
 }

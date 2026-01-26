@@ -5,7 +5,7 @@
 
 body {
   margin: 0;
-  background-color: rgb(0, 0, 0);
+  background: black;
   font-family: "Avara-Bold", serif;
 }
 
@@ -13,6 +13,7 @@ img {
   max-width: 100%;
   display: block;
 }
+
 
 .hero {
   position: relative;
@@ -25,11 +26,6 @@ img {
   inset: 0;
 }
 
-p {
-    color: white;
-}
-
-
 .slide {
   position: absolute;
   inset: 0;
@@ -37,39 +33,19 @@ p {
   height: 100%;
   object-fit: cover;
   filter: blur(14px);
-  transform: scale(1.1);
   opacity: 0;
   animation: slideshow 18s infinite;
 }
 
-.slide1 {
-  animation-delay: 0s;
-}
-
-.slide2 {
-  animation-delay: 6s;
-}
-
-.slide3 {
-  animation-delay: 12s;
-}
+.slide1 { animation-delay: 0s; }
+.slide2 { animation-delay: 6s; }
+.slide3 { animation-delay: 12s; }
 
 @keyframes slideshow {
-  0% {
-    opacity: 0;
-  }
-  10% {
-    opacity: 1;
-  }
-  30% {
-    opacity: 1;
-  }
-  40% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
 }
 
 .hero-title {
@@ -77,35 +53,35 @@ p {
   z-index: 2;
   height: 100%;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
+  flex-direction: column;
 }
 
 .hero-title h1 {
   font-size: 8rem;
-  color: rgb(0, 0, 0);
+  color: black;
   margin: 0;
 }
 
 .hero-title p {
   font-size: 2rem;
-  color: rgb(0, 0, 0);
+  color: black;
   margin: 0;
 }
 
-.grid-container{
-    display: grid;
-    padding: 15px 15px 15px 15px;
-    gap: 15px;
-    grid-template-columns: 5fr 1fr 2fr 1fr;
-    grid-template-areas:
-    "name name name bio"
-    "image-1 image-1 text-1 text-1"
+
+.grid-container {
+  display: grid;
+  padding: 16px;
+  gap: 0px;
+  grid-template-columns: 5fr 1fr 2fr 1fr;
+  grid-template-areas:
+    "bio bio bio bio"
+    "image-1 image-1 text-1 . "
     " . text-2 image-2 image-2"
     "text-3 image-3 image-3 . "
-    "image-4 .  text-4 . "
+    "image-4 . text-4 . "
     " . text-5 image-5 image-5"
     "text-6 image-6 image-6 . "
     "image-7 . text-7 . "
@@ -113,139 +89,109 @@ p {
     "image-9 image-9 text-9 text-9"
     " . text-10 image-10 image-10"
     "text-11 image-11 image-11 . "
-    "image-12 .  text-12 . "
+    "image-12 . text-12 . "
     " . text-13 image-13 image-13"
     "text-14 image-14 image-14 . "
     "image-15 image-15 text-15 text-15"
     " . text-16 image-16 image-16"
     "text-17 image-17 image-17 . "
-    "image-18 .  text-18 . ";
+    "image-18 . text-18 . ";
 }
 
-.image img {
-  width: 100%;
-}
-
-.text {
-  color: rgb(255, 255, 255);
-  font-size: 20px;
+p {
+  color: white;
   text-align: center;
-  margin-bottom: 80px;
 }
 
-.name {
-    grid-area: name;
+
+.bio { grid-area: bio; }
+
+.image-1 { grid-area: image-1;}
+.text-1 { grid-area: text-1; }
+
+.image-2 { grid-area: image-2; }
+.text-2 { grid-area: text-2; }
+
+.image-3 { grid-area: image-3; }
+.text-3 { grid-area: text-3; }
+
+.image-4 { grid-area: image-4; }
+.text-4 { grid-area: text-4; }
+
+.image-5 { grid-area: image-5; }
+.text-5 { grid-area: text-5; }
+
+.image-6 { grid-area: image-6; }
+.text-6 { grid-area: text-6; }
+
+.image-7 { grid-area: image-7; }
+.text-7 { grid-area: text-7; }
+
+.image-8 { grid-area: image-8; }
+.text-8 { grid-area: text-8; }
+
+.image-9 { grid-area: image-9; }
+.text-9 { grid-area: text-9; }
+
+.image-10 { grid-area: image-10; }
+.text-10 { grid-area: text-10; }
+
+.image-11 { grid-area: image-11; }
+.text-11 { grid-area: text-11; }
+
+.image-12 { grid-area: image-12; }
+.text-12 { grid-area: text-12; }
+
+.image-13 { grid-area: image-13; }
+.text-13 { grid-area: text-13; }
+
+.image-14 { grid-area: image-14; }
+.text-14 { grid-area: text-14; }
+
+.image-15 { grid-area: image-15; }
+.text-15 { grid-area: text-15; }
+
+.image-16 { grid-area: image-16; }
+.text-16 { grid-area: text-16; }
+
+.image-17 { grid-area: image-17; }
+.text-17 { grid-area: text-17; }
+
+.image-18 { grid-area: image-18; }
+.text-18 { grid-area: text-18; }
+
+
+.collapsed {
+  max-height: 0;
+  overflow: hidden;
+    padding: 0px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity .4s ease-in-out 0s,
+  transform .4s ease-in-out 0s,
+  max-height .4s ease-in-out .2s,
+  padding .4s ease-in-out .2s;
 }
 
-.bio {
-    grid-area: bio; 
+.expanded {
+  max-height: 1000px;
+  padding: 8px;
+  overflow: hidden;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: opacity .4s ease-in-out .4s,
+  transform .4s ease-in-out .4s,
+  max-height .4s ease-in-out 0s,
+  padding .4s ease-in-out 0s;
 
 }
-.text-1 {
-    grid-area: text-1;
+
+.trigger:hover {
+  cursor: url("data/cursor.png") 64 64  , pointer;
 }
-.image-1 {
-    grid-area: image-1;
-}
-.text-2 {
-    grid-area: text-2;
-}
-.image-2 {
-    grid-area: image-2;
-}
-.text-3 {
-    grid-area: text-3;
-}
-.image-3 {
-    grid-area: image-3;
-}
-.text-4 {
-    grid-area: text-4;
-}
-.image-4 {
-    grid-area: image-4;
-}
-.text-5 {
-    grid-area: text-5;
-}
-.image-5 {
-    grid-area: image-5;
-}
-.text-6 {
-    grid-area: text-6;
-}
-.image-6 {
-    grid-area: image-6;
-}
-.text-7 {
-    grid-area: text-7;
-}
-.image-7 {
-    grid-area: image-7;
-}
-.text-8 {
-    grid-area: text-8;
-}
-.image-8 {
-    grid-area: image-8;
-}
-.text-9 {
-    grid-area: text-9;
-}
-.image-9 {
-    grid-area: image-9;
-}
-.text-10 {
-    grid-area: text-10;
-}
-.image-10 {
-    grid-area: image-10;
-}
-.text-11 {
-    grid-area: text-11;
-}
-.image-11 {
-    grid-area: image-11;
-}
-.text-12 {
-    grid-area: text-12;
-}
-.image-12 {
-    grid-area: image-12;
-}
-.text-13 {
-    grid-area: text-13;
-}
-.image-13 {
-    grid-area: image-13;
-}
-.text-14 {
-    grid-area: text-14;
-}
-.image-14 {
-    grid-area: image-14;
-}
-.text-15 {
-    grid-area: text-15;
-}
-.image-15 {
-    grid-area: image-15;
-}
-.text-16 {
-    grid-area: text-16;
-}
-.image-16 {
-    grid-area: image-16;
-}
-.text-17 {
-    grid-area: text-17;
-}
-.image-17 {
-    grid-area: image-17;
-}
-.text-18 {
-    grid-area: text-18;
-}
-.image-18 {
-  grid-area: image-18;
+
+.trigger {
+  padding: 8px;
 }
